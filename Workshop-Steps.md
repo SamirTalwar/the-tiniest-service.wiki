@@ -31,18 +31,21 @@
     6. Commit!
 
 4. Deploy the container remotely.
-    1. Create an account on [Docker Hub](https://hub.docker.com/).
+    1. Re-tag the image to include the Docker Hub username provided, using `docker tag`.
 
-    2. Re-tag the image to include your Docker Hub username using `docker tag`.
+    2. Push the image to Docker Hub using `docker push`. Enter the password when prompted.
 
-    3. Push the image to Docker Hub using `docker push`.
-
-    4. Run your container as before but on the remote host using the `-H` switch. (A host will be provided.)
+    3. Run your container as before but on the remote host using the `-H` switch. (A host will be provided.)
 
        You may need to `unset DOCKER_TLS_VERIFY`, and `export DOCKER_TLS_VERIFY=1` when you need to talk to your local node. This becomes easier if you use separate shells for local and remote Docker management.
 
-    5. Find out which port is being forwarded using `docker port`.
+    4. Find out which port is being forwarded using `docker port`.
 
-    6. Check it out!
+    5. Check it out!
 
-7. Configure Nginx to behave as a reverse proxy for your container.
+5. Configure Nginx to behave as a reverse proxy for your container.
+    1. Fork the provided Nginx configuration repository.
+
+    2. Create your configuration file and raise a pull request.
+
+    3. Prod one of the facilitators to merge it.
