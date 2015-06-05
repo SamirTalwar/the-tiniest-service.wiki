@@ -13,3 +13,4 @@
 - [ ] Install Nagios on the infra instance
 - [ ] Give them a Consul-Template script
 - [ ] Get Nagios polling every second
+- [ ] Make Jenkins update the pull request status through sheer force of will
