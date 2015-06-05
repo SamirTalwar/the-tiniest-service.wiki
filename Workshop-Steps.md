@@ -52,6 +52,8 @@
 
 6. Configure Nagios to monitor your service.
 
+7. Create a test case that ensures your service works. There is an example [in a branch](https://github.com/SamirTalwar/the-tiniest-service/tree/test-harness) on the main repository.
+
 7. Continuously deploy your service.
     1. Stop and remove your service.
 
