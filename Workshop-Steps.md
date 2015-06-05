@@ -24,7 +24,7 @@
 
     4. Let's run your Docker container.
 
-            docker run --rm -it -p 8080:8080 $YOURNAME
+            docker run --rm -it -p 8080:8080 --name=$YOURNAME $YOURNAME
 
     5. Check out your web service at http://$(boot2docker ip):8080/ .
 
@@ -38,3 +38,9 @@
     3. Push the image to Docker Hub using `docker push`.
 
     4. Run your container as before but on the remote host using the `-H` switch. (A host will be provided.)
+
+       You may need to `unset DOCKER_TLS_VERIFY`, and `export DOCKER_TLS_VERIFY=1` when you need to talk to your local node. This becomes easier if you use separate shells for local and remote Docker management.
+
+    5. Find out which port is being forwarded using `docker port`.
+
+    6. Check it out!
