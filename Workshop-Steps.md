@@ -13,19 +13,19 @@
     1. Write a Dockerfile using the busybox base image. [15 minutes]
 
        > You care about the following commands: FROM, EXPOSE, COPY, RUN and ENTRYPOINT.
-       > Go to the docs at http://docs.docker.com/reference/builder/ and start writing your Dockerfile."
+       > Go to the docs at http://docs.docker.com/reference/builder/ and start writing your Dockerfile.
 
     2. Come up with a name for your excellent service!
 
     3. Build your Docker image.
 
-           docker build --tag=$YOURNAME .
-           docker images
+            docker build --tag=$YOURNAME .
+            docker images
 
     4. Let's run your Docker container.
 
-           docker run --rm -it -p 8080:8080 $YOURNAME
+            docker run --rm -it -p 8080:8080 $YOURNAME
 
-    6. Check out your web service at http://$(boot2docker ip):8080/ .
+    5. Check out your web service at http://$(boot2docker ip):8080/ .
 
-    5. Commit!
+    6. Commit!
