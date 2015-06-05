@@ -51,6 +51,11 @@
     3. Prod one of the facilitators to merge it.
 
 6. Configure Nagios to monitor your service.
+    1. Fork the provided Nagios configuration repository.
+
+    2. Create your server configuration in an appropriately names config file and raise a pull request.
+
+    3. Prod one of the facilitators to merge it.
 
 7. Create a test case that ensures your service works. There is an example [in a branch](https://github.com/SamirTalwar/the-tiniest-service/tree/test-harness) on the main repository.
 
