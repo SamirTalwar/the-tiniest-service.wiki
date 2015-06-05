@@ -44,3 +44,5 @@
     5. Find out which port is being forwarded using `docker port`.
 
     6. Check it out!
+
+7. Configure Nginx to behave as a reverse proxy for your container.
