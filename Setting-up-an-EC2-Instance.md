@@ -19,7 +19,7 @@
 
 8. Install Docker using `sudo yum install docker`.
 
-9. Add the ec2-user to the `docker` group using `usermod -G ec2-user,wheel,docker ec2-user` or similar.
+9. Add the ec2-user to the `docker` group using `sudo usermod -G ec2-user,wheel,docker ec2-user` or similar.
 
 10. Add the following line to `/etc/sysconfig/docker`:
 
