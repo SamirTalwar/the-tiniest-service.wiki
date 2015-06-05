@@ -49,3 +49,28 @@
     2. Create your server configuration in the appropriate section of the nginx.conf file and raise a pull request.
 
     3. Prod one of the facilitators to merge it.
+
+6. Configure Nagios to monitor your service.
+
+7. Continuously deploy your service.
+    1. Stop and remove your service.
+
+    2. Create a new Jenkins job that points to your Git repository.
+
+            #!/bin/sh
+
+            TAG=zero2continuousdeployment/example
+            SERVICE=example
+
+            ./test
+            docker build --tag=$TAG .
+            docker push $TAG
+
+            export DOCKER_HOST=tcp://services.samirtalwar.com:2375
+            docker pull $TAG
+            docker stop $SERVICE && docker rm $SERVICE || :
+            docker run -d -P --name=$SERVICE $TAG
+
+    3. Run it.
+
+    4. Figure out what the new port is, and observe Nagios cry.
