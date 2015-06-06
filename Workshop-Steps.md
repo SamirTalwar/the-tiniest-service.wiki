@@ -53,7 +53,7 @@
 6. Configure Nagios to monitor your service.
     1. Fork the [provided Nagios configuration repository](https://github.com/SamirTalwar/zero2continuousdeployment-nagios-conf).
 
-    2. Create your server configuration in an appropriately names config file and raise a pull request.
+    2. Create your server configuration in an appropriately named config file and raise a pull request.
 
     3. Prod one of the facilitators to merge it.
 
