@@ -35,7 +35,7 @@
 
     2. Push the image to Docker Hub using `docker push`. Enter the password when prompted.
 
-    3. Run your container as before but on the remote host using the `-H` switch, pointing to tcp://services.samirtalwar.com:2375
+    3. Run your container as before but on the remote host using the `-H` switch, pointing to tcp://services.samirtalwar.com:2375. Don't reserve yourself a specific port!
 
        You may need to `unset DOCKER_TLS_VERIFY`, and `export DOCKER_TLS_VERIFY=1` when you need to talk to your local node. This becomes easier if you use separate shells for local and remote Docker management.
 
