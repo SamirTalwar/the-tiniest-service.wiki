@@ -57,11 +57,13 @@
 
     2. Create your server configuration in an appropriately named config file and raise a pull request.
 
-    3. Prod one of the facilitators to merge it.
+    3. Once your build is green, prod one of the facilitators to merge it.
 
-7. Create a test case that ensures your service works. There is an example [in a branch](https://github.com/SamirTalwar/the-tiniest-service/tree/test-harness) on the main repository.
+    4. Once the nagios deployment job has run on [Jenkins](http://jenkins.samirtalwar.com), you should be able to monitor your service through http://web.samirtalwar.com:8080.
 
 7. Continuously deploy your service.
+    1. Create a test case that ensures your service works. There is an example [in a branch](https://github.com/SamirTalwar/the-tiniest-service/tree/test-harness) on the main repository.
+
     1. Stop and remove your service.
 
     2. Create a new Jenkins job that points to your Git repository.
