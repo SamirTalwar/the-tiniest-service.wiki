@@ -1,6 +1,16 @@
 1. Create an Amazon Linux instance.
 
-2. Open the ports 22 (SSH), 2375 (Docker) and 32768-61000 (Docker auto-port-handling) over TCP.
+2. Open the following ports:
+    1. SSH: TCP 22
+    2. DNS: UDP 53
+    3. Docker HTTP API: TCP 2375
+    4. Docker auto-port forwarding: TCP 32768-61000
+    5. Consul Server RPC: TCP 8300
+    6. Consul Serf LAN: TCP & UDP 8301
+    7. Consul Serf WAN: TCP & UDP 8302
+    8. Consul CLI RPC: TCP 8400
+    9. Consul HTTP API: TCP 8500
+    10. Consul DNS Interface: TCP & UDP 8600
 
 3. Download the PEM file.
 
